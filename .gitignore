@@ -1,0 +1,14 @@
+# Dependencies and generated files
+node_modules/
+client/dist/
+npm-debug.log*
+
+# Local environment settings
+server/.env
+client/.env
+client/.env.local
+
+# Editor and operating-system files
+.vscode/
+.DS_Store
+Thumbs.db
