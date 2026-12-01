@@ -407,3 +407,4 @@ Before submitting, check that:
 8. **What is Git branching?** A branch is an independent line of work that lets us develop a feature without changing the main branch immediately.
 9. **What is Git merge?** Merge brings the changes from one branch into another branch.
 10. **How does React communicate with Express?** React sends HTTP requests with `fetch`; Express processes them, reads/writes MongoDB through Mongoose, and returns JSON.
+"# fullstack-final-project"   gitinit  git add .  git commit -m "first commit"  git brach -M main  git remote add origin https://github.com/tushar-895/fullstack-final-project.git  git push -u origin main
